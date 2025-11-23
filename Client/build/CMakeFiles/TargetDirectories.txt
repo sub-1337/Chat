@@ -1,0 +1,5 @@
+D:/git/Chat/Client/build/CMakeFiles/QtHello.dir
+D:/git/Chat/Client/build/CMakeFiles/edit_cache.dir
+D:/git/Chat/Client/build/CMakeFiles/rebuild_cache.dir
+D:/git/Chat/Client/build/CMakeFiles/QtHello_autogen_timestamp_deps.dir
+D:/git/Chat/Client/build/CMakeFiles/QtHello_autogen.dir

@@ -1,0 +1,3 @@
+C:\cmake\bin\cmake.exe -E rm -f CMakeFiles\QtHello.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\QtHello.dir/objects.a @CMakeFiles\QtHello.dir\objects1.rsp
+C:\msys64\ucrt64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\QtHello.dir/objects.a -Wl,--no-whole-archive -o QtHello.exe -Wl,--out-implib,libQtHello.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\QtHello.dir\linkLibs.rsp
